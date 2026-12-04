@@ -5,6 +5,7 @@ compatibility_date = "2026-12-01"
 # Public Firebase Web client config for Cloudflare Pages builds
 # (bundled into client JS; security is enforced by Firestore Rules & Auth domains).
 [vars]
+VITE_SITE_URL = "https://rehued.pages.dev"
 VITE_FIREBASE_API_KEY = "AIzaSyAP0NQqt_tsjFEB7C1KJlh8Vq-5VRgZIvs"
 VITE_FIREBASE_AUTH_DOMAIN = "rehued-006.firebaseapp.com"
 VITE_FIREBASE_PROJECT_ID = "rehued-006"
